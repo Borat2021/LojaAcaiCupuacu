@@ -1,0 +1,256 @@
+/* CONFIGURAR*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* TODA PAGINA*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0e0c0c;
+}
+
+/* DISTRIBUIÇÃO DOS OBJETOS NA CENA*/
+.Container {
+    border: 4px solid black;
+    position: relative; 
+    display: block;   
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+}
+/* COMO FICA A IMAGEM DE FUNDO*/
+#imagemFundo {
+    width: 100%;
+    display: block;
+    transition: opacity 0.6s ease-in-out;
+    position: fixed;
+    
+}
+/* TRANSPARENCIA DA IMGEM DE FUNDO APÓS O EFEITO*/
+#imagemFundo.fundo-transparente {
+    opacity: 0.2; 
+}
+
+/* POSIÇÃO INICIAL DA LOGO NA CENA*/
+#logo {
+    width: 25%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.6s ease-in-out;
+    z-index: 10;
+    cursor: pointer;
+}
+/* POSIÇÃO FINAL DA LOGO NA CENA */
+#logo.canto-esquerdo {
+    top: 1%;        
+    left: 20px;       
+    transform: translate(0, 0);
+    width: 15%; 
+}
+/* POSIÇÃO E EFEITO DO LINK PARA ACESSO AO CATALOGO*/
+.Catalogo {
+    position: absolute;
+    top: 33%;       
+    left: 3%;       
+    opacity: 0;       
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s;
+    z-index: 6;
+}
+/*EFEITO DO LINK PARA ACESSO AO CATALOGO*/
+.Catalogo.visivel {
+    opacity: 1;
+    visibility: visible;
+    display:flex;
+    flex-direction: column;
+}
+/* CORES E FORMATO DO LINK PARA ACESSO AO CATALOGO*/
+.Catalogo a {
+    
+    margin: 25px;
+    display: inline-block;
+    padding: 1px 22px;
+    background-color: #8d4f03; 
+    color: rgb(233, 207, 159);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+    border: 3px solid rgb(233, 207, 159);
+    transition: background-color 0.2s ease;
+
+    
+    
+}
+/* CORES  DO LINK PARA ACESSO AO CATALOGO QUANDO PASSAR O MOUSE*/
+.Catalogo a:hover {
+    background-color: #f3b263;
+    color: #4A154B;
+    border: 3px solid #4A154B;
+    
+}
+
+/* SOBRE NÓS (ESPAÇO TROPICAL DO BARULHO)*/
+.SobreNos {
+    position: absolute;
+    top: 10px;
+    left: 22%;        
+    right: 40px;
+    
+    /* Mantém a caixa em metade da tela e ativa a rolagem se necessário */
+    max-height: 55%;  
+    overflow-y:auto; 
+    
+    opacity: 0;       
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s;
+    z-index: 4;
+    
+    /* REMOVIDO: background, border e box-shadow saíram daqui para ficar transparente */
+    padding: 0 20px 2px 2px; 
+}
+
+.SobreNos.visivel {
+    opacity: 1;
+    visibility: visible;
+
+}
+
+/* Cabeçalho também totalmente transparente */
+.CabecalhoSobre {
+    top: 0;
+    width: 100%; 
+    /* REMOVIDO: background-color removido para não cobrir o texto com fundo sólido */
+    padding-top: 10px;   
+    padding-bottom: 2px; 
+    margin-bottom: 10px;
+    margin-top: 10px;  
+
+             
+}
+/* Títulos individuais de cada parte da história */
+.Coluna h2 {
+
+    text-align: center;
+    background-color: #874C7A;
+    font-size: 1.1rem;
+    color: #0a0a0a; 
+    margin-bottom: 0.8%; 
+    font-weight: bold;
+    line-height: 1.4;
+    display: block; 
+    /* Sombra forte nas letras */
+    text-shadow: 1px 1px 6px #ff8c00;
+
+        position:sticky;
+    top: 0%;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+.SobreNos h1 {
+    font-size: 2rem;
+    color: #ff8c00; 
+    /* Sombra forte aplicada nas letras para garantir a leitura sobre a imagem */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 1), 0 0 10px rgba(0, 0, 0, 0.8);
+    display: block;
+    text-align: center;
+
+}
+
+/* Alinhamento horizontal das 3 colunas da história */
+.ColunasContainer {
+    display: flex;
+    gap: 30px;          
+    width: 100%;
+
+}
+
+.Coluna {
+    flex: 1;            
+    min-width: 220px; 
+
+}
+
+
+
+/* Parágrafos da história totalmente legíveis e justificados */
+.Coluna p {
+    
+    margin: 10px 10px 10px;
+    width: 95%;
+    margin-bottom: 100px;
+    line-height: 1.6;   
+    color: #ffffff !important; 
+    font-size: 0.92rem;
+    text-align: justify; 
+    /* SOLUÇÃO DE LEITURA: Como não há fundo, uma sombra preta intensa (text-shadow) 
+       ao redor de cada letra branca garante que o texto fique 100% legível sobre qualquer imagem */
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 1), -1px -1px 0px rgba(0, 0, 0, 1), 1px -1px 0px rgba(0, 0, 0, 1), -1px 1px 0px rgba(0, 0, 0, 1), 1px 1px 0px rgba(0, 0, 0, 1);
+}
+
+
+
+/* ==========================================================================
+   4. SEÇÃO DO CARROSSEL DE PRODUTOS (POSICIONADO NO ESPAÇO MARCADO)
+   ========================================================================== */
+.CarrosselProdutos {
+    position: absolute;
+    bottom: 0.1%;       /* Distância exata da base da página */
+    left: 2%;          /* Alinhado na mesma margem do texto acima */
+    right: 40px;        /* Vai até o canto direito da tela */
+    height: 70vh;      /* Altura regulada para caber no seu espaço em vermelho */
+    overflow: hidden;   
+    padding: 10% 0;
+    opacity: 0;        
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s;
+    z-index: 5;
+}
+
+/* Ativada via JS ao clicar na logo */
+.CarrosselProdutos.visivel {
+    opacity: 1;
+    visibility: visible;
+}
+
+.CarrosselTrilho {
+    display: flex;
+    width: max-content;
+    animation: rolarAutomatico 60s linear infinite; /* Roda sozinho continuamente */
+}
+
+.CarrosselTrilho:hover {
+    animation-play-state: paused; /* Pausa o carrossel se colocar o mouse por cima */
+}
+
+.SlideProduto {
+    height: 300px; 
+    flex-shrink: 0;
+}
+
+.SlideProduto img {
+    height: 150%;
+    width: auto;
+    object-fit: cover;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.6); 
+}
+
+/* Animação CSS nativa para o movimento infinito */
+@keyframes rolarAutomatico {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+      
+ 

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Espaço Tropical do Barulho</title>
+    <link rel="stylesheet" href="catalogo-style.css">
+</head>
+<body>
+    <img id="imagemFundo" class="imagem-interativa" src="imagens/fundo.png" alt="Tela de Fundo">
+    <header class="TopoCatalogo">
+        <div class="LogoContainer">           
+
+            <a href="index.html">
+                <img src="imagens/logoCardapio.png" alt="Logo Espaço Tropical">
+ 
+            </a>
+            <h1>Nosso Cardápio</h1>
+        </div>
+        <a href="index.html" class="BotaoVoltar">← Voltar ao Início</a>
+        <a href="sobreNos.html" class="BotaoVoltar">← Sobre Nós</a>
+    </header>
+
+    <main class="MenuCatalogo">
+      
+        <!-- ================= CARROSSEL 1: AÇAÍS ================= -->
+        <section class="CategoriaSecao">
+            
+            <h2 class="TituloCategoria gourmet">Gourmet / Premium </h2>
+            
+            <div class="CarrosselContainer">
+                <!-- Botões de Controle (Chamam a função JavaScript passando o ID do contêiner) -->
+                <button class="SetaCarrossel esquerda" onclick="rolarCarrossel('carrosselAcai', -310)">‹</button>
+                
+                <div id="carrosselAcai" class="CarrosselCatalogo">
+                    <div class="TrilhoCatalogo">
+                        <div class="CardCatalogo">
+                            <img src="imagens/Nutela.png" alt="Açaí Nutela">
+                            <div class="DetalhesCard">
+                                <h3>Ninho & Nutella Ostentação:</h3>
+                                <p> Açaí, generosas camadas de creme de leite Ninho artesanal, morangos frescos picados e Nutella original injetada no copo.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 36,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/pistache.png" alt="pistache">
+                            <div class="DetalhesCard">
+                                <h3>O Supremo Pistache: </h3>
+                                <p>Açaí, creme trufado de pistache, pedaços de chocolate branco e castanha de caju xerém para dar crocância.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 40,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/churros.png" alt="Churros">
+                            <div class="DetalhesCard">
+                                <h3>Churros Cake: </h3>
+                                <p>Açaí, doce de leite cremoso, rodelas de banana e polvilhado com açúcar e canela.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/cookes.png" alt="Cookies">
+                            <div class="DetalhesCard">
+                                <h3>Cookies & Cream: </h3>
+                                <p>Açaí, pedaços de biscoito Oreo ou Negresco picados, calda de chocolate e chantilly por cima.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 30,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/ourobrancotropical.png" alt="Cookies">
+                            <div class="DetalhesCard">
+                                <h3>Ouro Branco Tropical: </h3>
+                                <p>Creme de cupuaçu, pedaços de bombom Ouro Branco picados, raspas de chocolate ao leite e calda de caramelo artesanal.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 32,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/redvelt.png" alt="Cookies">
+                            <div class="DetalhesCard">
+                                <h3>Cupuaçu Red Velvet:  </h3>
+                                <p>Creme de cupuaçu intercalado com geleia rústica de morango com amora, pedaços de brownie de chocolate branco e leite Ninho salpicado.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 26,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/castanhadoPara.png" alt="Cookies">
+                            <div class="DetalhesCard">
+                                <h3>Crocante de Trancoso: </h3>
+                                <p>Creme de cupuaçu, ganache de chocolate meio amargo, castanha-do-pará em lâminas tostadas e fios de mel de cacau.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 26,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>                                                  
+                    </div>
+                </div>
+
+                <button class="SetaCarrossel direita" onclick="rolarCarrossel('carrosselAcai', 310)">›</button>
+            </div>
+
+            <h2 class="TituloCategoria Funcional ">Fit & Funcional </h2>
+            
+            <div class="CarrosselContainer">
+                <button class="SetaCarrossel esquerda" onclick="rolarCarrossel('carrosselCupuacu', -310)">‹</button>
+                
+                <div id="carrosselCupuacu" class="CarrosselCatalogo">
+                    <div class="TrilhoCatalogo">
+                        <div class="CardCatalogo">
+                            <img src="imagens/max.png" alt="energy max">
+                            <div class="DetalhesCard">
+                                <h3>Açaí Energy Max: </h3>
+                                <p>Açaí batido puro, fatias de banana, granola integral sem açúcar e mel silvestre orgânico.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 26,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/power.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Power Protein:</h3>
+                                <p>Açaí, uma dose de Whey Protein sabor baunilha ou chocolate, pasta de amendoim integral e chips de coco.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 34,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/foods.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Super Foods: </h3>
+                                <p>Açaí, sementes de chia, linhaça dourada, fatias de morango e pedaços de kiwi.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/maromba.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>O Maromba: </h3>
+                                <p>Açaí, paçoca diet esfarelada, banana e calda de chocolate zero açúcar.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        
+                        <div class="CardCatalogo">
+                            <img src="imagens/Amazonas.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Amazonas Termogênico: </h3>
+                                <p>Creme de cupuaçu puro (sem açúcar refinado), rodelas de kiwi, nibs de cacau 100% e raspas de gengibre fresco.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>  
+                        <div class="CardCatalogo">
+                            <img src="imagens/Clean Protein.jpg" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Clean Protein: </h3>
+                                <p>Creme de cupuaçu, uma dose de Whey Protein isolado sabor baunilha, pasta de castanha de caju integral e amêndoas laminadas.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 26,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>                                           
+                        <div class="CardCatalogo">
+                            <img src="imagens/Antiox Power.jpg" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Antiox Power: </h3>
+                                <p>Creme de cupuaçu, mirtilos (blueberries) frescos, sementes de girassol tostadas e fios de néctar de tâmara ou mel orgânico.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 35,50</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/manga.jpg "alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Energia da Floresta: </h3>
+                                <p>Creme de cupuaçu, granola de sementes (sem glúten), lascas de coco queimado e pedaços de manga palmer bem docinha.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,50</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>                        
+
+                    </div>
+
+                 </div>
+
+                <button class="SetaCarrossel direita" onclick="rolarCarrossel('carrosselCupuacu', 310)">›</button>
+            </div>
+
+            <h2 class="TituloCategoria Funcional ">Barcas e taças</h2>
+            
+            <div class="CarrosselContainer">
+                <button class="SetaCarrossel esquerda" onclick="rolarCarrossel('carrosselBarca', -310)">‹</button>
+                
+                <div id="carrosselBarca" class="CarrosselCatalogo">
+                    <div class="TrilhoCatalogo">
+                        <div class="CardCatalogo">
+                            <img src="imagens/Barca casal.png" alt="energy max">
+                         <div class="DetalhesCard">
+                                <h3>Barca Casal (Para 2 Pessoas):  </h3>
+                                <p>Uma barca plástica de 500g a 800g cheia de açaí, dividida ao meio com 4 acompanhamentos tradicionais (ex: MM's, leite em pó, banana e uva) e duas caldas.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 30,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/Barcafamilia.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Barca Família / Galera (Para 3 a 4 Pessoas):</h3>
+                                <p>Barca grande de 1kg a 1,2kg de açaí, cercada por até 6 adicionais diferentes e chocolates inteiros decorando as bordas (como barras de KitKat ou Bis).</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 56,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/Barca casalcupuaçu.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Barca Duas Linhas (Para 2 Pessoas): </h3>
+                                <p>Uma barca preenchida metade com creme de cupuaçu e metade com açaí. No meio, uma fileira divisória de leite em pó, acompanhada por morangos, uvas sem semente e calda de chocolate branco.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 30,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/Barcafamiliacupuaçu.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Barca Suprema Amazônica (Para 3 a 4 Pessoas): </h3>
+                                <p>Barca grande com uma base generosa de cupuaçu, decorada nas bordas com bombons Sonho de Valsa inteiros, acompanhada por 6 adicionais separados (paçoca, confetes, banana, raspas de chocolate, calda de morango e leite condensado).</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 56,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>
+                        <div class="CardCatalogo">
+                            <img src="imagens/taça.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Taça Vulcão: </h3>
+                                <p>Taça de vidro ou acrílico com a borda lambuzada de doce de leite ou Nutella e colada em castanhas. Por dentro, açaí intercalado com pedaços de brownie e morango.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div> 
+                        <div class="CardCatalogo">
+                            <img src="imagens/taçacupuaçu.png" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>Taça Nevado de Cupuaçu:  </h3>
+                                <p>Taça de vidro com a borda generosamente lambuzada de creme de Nutella e polvilhada com leite Ninho. Por dentro, camadas de creme de cupuaçu intercaladas com pedaços de chocolate trufado e calda artesanal de frutas vermelhas.</p>
+                                <div class="PrecoBotao"><span class="Valor">R$ 28,00</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div> 
+                                                                                                                        
+                    </div>
+                    
+                </div>
+
+             <button class="SetaCarrossel direita" onclick="rolarCarrossel('carrosselBarca', 310)">›</button>
+            </div>
+                        <h2 class="TituloCategoria Funcional ">Bancada</h2>
+            
+            <div class="CarrosselContainer">                
+                <div id="carrosselBancada" class="CarrosselCatalogo">
+                    <div class="TrilhoCatalogo">
+
+                        <div class="CardCatalogoBancada">
+                            <img class="ImagemEstendido" src="imagens/bancada.jpg" alt="Power">
+                            <div class="DetalhesCard">
+                                <h3>O Clássico </h3>
+                                <p>Açaí, fatias de banana, granola crocante, leite condensado e MM's.</p>
+
+                                <h3>Açaí Puro / "Raiz": </h3>
+                                <p>polpa pura batida e servida em temperatura ambiente ou gelada, acompanhada de farinha de tapioca ou de d’água com peixe ou camarão.</p>
+                                
+                                <h3>Açaí com Whey protein </h3>
+                                <p>Focado em academias, a base é batida com suplementos proteicos e frutas como banana, sem adição de xaropes açucarados.</p>                                
+
+                                <h3>Açaí trugfado ou Gourmet</h3>
+                                <p>Servido em camadas montadas em copos intercaladas cliente escolhe o tamanho (300ml, 500ml ou 700ml) e define a proporção da base: 100% Cupuaçu, 100% Açaí ou Metade/Metade (Casadinho).</p>                               
+
+                                <h3>Sorvete / Gelato de Açaí: </h3>
+                                <p>bola na casquinha ou no cascão.</p> 
+                              <h4>Direito a 3 adicionais grátis + caldas à vontade, cobrando à parte os itens premium (Nutella, KitKat, Ouro Branco). </h4>                              
+                                
+                                <div class="PrecoBotao"><span class="Valor">Valor sob consulta</span><a href="https://wa.me" target="_blank" class="BotaoPedir">Pedir</a></div>
+                            </div>
+                        </div>                                                                                                                         
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+               
+<img class="pesonagemLateral" src="imagens/personagemOlhando.jpg" alt="Logo Espaço Tropical">
+    </main>
+    <!-- Importação do arquivo de lógica para as setas funcionarem -->
+    <script src="catalogo.js"></script>
+</body>
+</html>
+
+
+
+
+

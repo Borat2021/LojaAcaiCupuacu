@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    
+}
+
+body {
+    color: #070707;
+    padding-bottom: 60px;
+    position: relative; /* Base necessária para as posições absolutas */
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* FORÇA A IMAGEM DE FUNDO A FICAR TRAVADA ATRÁS DE TUDO */
+#imagemFundo {
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:auto;
+    object-fit: cover;
+    
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Cabeçalho */
+.TopoCatalogo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.09% 0.2%;
+    background-color: #381b31;
+    border-bottom: 3px solid #C59EB9;
+
+    /* SOLUÇÃO: Congela a barra roxa no topo da janela do navegador */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 91; /* Garante que o topo fique sempre à frente das imagens dos produtos */
+}
+
+.LogoContainer {
+    display: flex;
+    align-items: center;
+    gap: 15px;    
+    pointer-events: none;
+}
+
+.LogoContainer img {
+    height: 5rem;
+    width: auto;
+}
+
+.LogoContainer h1 {
+    font-size: 1.5rem;
+    color: #fffefc;
+    position: relative;
+}
+
+.BotaoVoltar {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.BotaoVoltar:hover {
+    color: #d860b4;
+}
+
+/* Estrutura das Seções */
+.MenuCatalogo {
+    max-width:80%;
+    margin: 5% 2% 0 auto;
+    padding: 0 20px;
+}
+
+.CategoriaSecao {
+    margin-bottom: 60px;
+    position: relative; /* Base para o posicionamento absoluto das setas laterais */
+}
+
+.TituloCategoria {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-top: 3px solid rgba(158, 7, 37, 0.753);
+    
+    /* SOLUÇÃO: Cor verde com 20% de transparência (0.8 de opacidade) */
+    background-color: rgba(244, 250, 186, 0.486);
+
+}
+/* CONTÊINER DO CARROSSEL COM BOTOES DE CONTROLE */
+.CarrosselContainer {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    
+}
+
+.CarrosselCatalogo {
+    width: 100%;
+    overflow-x: auto; /* Mantém arrastável nativamente no celular */
+    scroll-behavior: smooth; /* Cria o deslizamento suave no clique */
+    padding: 15px 5px;
+}
+
+/* Esconde a barra cinza inferior mantendo o layout limpo */
+.CarrosselCatalogo::-webkit-scrollbar {
+    display: none;
+}
+
+.TrilhoCatalogo {
+    display: flex;
+    gap: 30px;
+    width: max-content;
+}
+
+/* ESTILIZAÇÃO DAS SETAS LATERAIS (AVANÇAR E VOLTAR) */
+.SetaCarrossel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    background-color: rgba(26, 26, 26, 0.95);
+    border: 2px solid #f3f2f2;
+    color: #ff8c00;
+    font-size: 1.6rem;
+    font-weight: bold;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 90;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.SetaCarrossel:hover {
+    background-color: #ff8c00;
+    color: #0a0a0a;
+}
+
+.SetaCarrossel.esquerda {
+    left: -20px; /* Avança levemente para fora da borda do card */
+}
+
+.SetaCarrossel.direita {
+    right: -20px;
+}
+
+/* Cards Comerciais */
+.CardCatalogo {
+    width: 280px; 
+    background-color: #B8778D;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    border: 3px solid #602D34;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.CardCatalogo img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.DetalhesCard {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.DetalhesCard h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #030303;
+    font-weight: bold;
+}
+
+.DetalhesCard p {
+    font-size: 0.85rem;
+    color: #000000;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex: 1;
+}
+.DetalhesCard h4 {
+    font-size: 0.7rem;
+    color: #037a09;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+/* Preço e Pedido */
+.PrecoBotao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.Valor {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #3B1230;
+}
+
+.BotaoPedir {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #792f66;
+    border: 2px solid #4d193f;
+
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+
+}
+
+.BotaoPedir:hover {
+    background-color: #4d193f; 
+    border: 2px solid #c2bdbf;
+}
+
+
+.CardCatalogoBancada {
+    width: 65%;
+    background-color: #B8778D;
+    border-radius: 12px;
+    border: 3px solid #2d2d2d;
+    display: flex;
+}
+.ImagemEstendido {
+    width: 70%;
+    height: 100%;
+    object-fit: cover;
+}
+.pesonagemLateral{
+    display: flex;
+    padding: 1% 1% 0% 1%;
+    margin: 10% 5%;
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 15%;
+    z-index: 2; 
+    
+}
+.card-dev {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+
+  /* SOLUÇÃO: Fixa e centraliza o elemento na tela */
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100; /* Garante que o card fique por cima de todos os outros objetos da cena */
+}
+
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4a90e2;
+  margin-bottom: 20px;
+}
+
+.titulo {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #4a90e2;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.nome {
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.info-item {
+  margin: 12px 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.info-item strong {
+  color: #333;
+}
+
+.links {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.btn-link {
+  display: flex;         
+  align-items: center; 
+  justify-content: center;
+  gap: 8px;               
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-github {
+  background-color: #24292e;
+  color: #ffffff;
+}
+.btn-github img {
+    
+    width: 24px;
+    height: 24px;
+    filter: invert(100%);
+}
+.btn-github:hover {
+  background-color: #5d6166;
+}
+
+.btn-linkedin {
+  background-color: #0E76A8;
+  color: #ffffff;
+
+}
+.btn-linkedin img {    
+    width:  27px;
+    height: 27px;
+}
+
+.btn-linkedin:hover {
+  background-color: #1d0ea8;
+}
+
+.btn-email {
+  background-color: #e7f1ff;
+  color: #4a90e2;
+}
+.btn-email img {    
+    width:  27px;
+    height: 27px;
+}
+
+.btn-email:hover {
+  background-color: #d0e3ff;
+}
